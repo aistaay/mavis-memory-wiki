@@ -779,7 +779,7 @@ function cryptoDashboardHtml(d) {
         <div class="dash-tile"><div class="label">Open position THB</div><div class="value ${openPositionThb ? 'neutral' : 'neutral'}">${fmtThb(openPositionThb)}</div><div class="small">${openTrades.length ? `${openTrades.length} open · THB leg ${fmtSignedThb(exposureByAsset.THB || 0)}` : 'No open position'}</div></div>
         <div class="dash-tile"><div class="label">Vs buy & hold</div><div class="value ${numClass(p.vsHoldThb)}">${fmtSignedThb(p.vsHoldThb)}</div><div class="small">${fmtPct(p.vsHoldPct)}</div></div>
         <div class="dash-tile"><div class="label">Current action</div><div class="value">${d.recommendedAction || d.paperStatus || '—'}</div><div class="small">Last trade: ${lastTrade}</div></div>
-        <div class="dash-tile"><div class="label">Automation</div><div class="value">${latestN8n?.status || '—'}</div><div class="small">n8n ${auto.n8nSchedule || '—'} · last checked ${auto.n8nLastCheckedIso || '—'}</div></div>
+        <div class="dash-tile"><div class="label">Automation</div><div class="value">${latestN8n?.status || auto.n8nStatus || '—'}</div><div class="small">n8n ${auto.n8nSchedule || '—'} · last checked ${auto.n8nLastCheckedIso || '—'}</div></div>
       </div>
 
       <h4 style="margin:12px 0 8px;">Current holdings</h4>
