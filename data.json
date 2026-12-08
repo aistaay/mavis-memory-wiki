@@ -2,7 +2,7 @@
   "meta": {
     "title": "Mavis Memory Wiki",
     "description": "A living record of conversations, subjects, and daily work between Damon and Mavis.",
-    "lastUpdated": "2026-12-07"
+    "lastUpdated": "2026-12-08"
   },
   "projects": [
     {
@@ -113,12 +113,12 @@
         "crypto-paper-trading"
       ],
       "cryptoDashboard": {
-        "lastUpdatedIso": "2026-12-07 21:00:21 +07 (+0700)",
+        "lastUpdatedIso": "2026-12-08 21:00:17 +07 (+0700)",
         "mode": "paper-only V2 small-increment planned positions",
         "paperStatus": "PAPER_ONLY",
         "recommendedAction": "SOURCE_UNAVAILABLE — no paper action",
         "dailyStatus": "SOURCE_UNAVAILABLE",
-        "reconciliation": "Current V2 state, snapshot, ledger, and n8n state files could not be read from Google Drive/macOS (Resource deadlock avoided). Holdings are the documented V2 opening balances only; archived V1 churn is excluded.",
+        "reconciliation": "Current V2 state, snapshot, ledger, and n8n state files could not be read from Google Drive/macOS (Resource deadlock avoided). Holdings use documented V2 opening balances only; archived V1 churn is excluded.",
         "reconciliationDetail": {
           "rowCount": 0,
           "latestRowTs": null,
@@ -144,12 +144,12 @@
         },
         "v2Rule": "Paper-only; small increments only; one open planned position at a time; max 100 XRP or 500 ADA per new paper position. No real trades authorized.",
         "portfolio": {
-          "valueThb": 149095.032,
+          "valueThb": 149913.648,
           "dailyPnlPct": null,
           "dailyPnlThb": null,
           "vsHoldThb": 0.0,
           "vsHoldPct": 0.0,
-          "benchmarkValueThb": 149095.032,
+          "benchmarkValueThb": 149913.648,
           "feeCreditThb": 0.0,
           "tradeCount": 0,
           "kubHoldingAmount": 0.0,
@@ -159,13 +159,13 @@
           {
             "asset": "XRP",
             "amount": 831.0,
-            "valueThb": 22171.079999999998,
+            "valueThb": 22586.579999999998,
             "initialAmount": 831.0
           },
           {
             "asset": "ADA",
             "amount": 28794.0,
-            "valueThb": 126923.952,
+            "valueThb": 127327.06799999998,
             "initialAmount": 28794.0
           },
           {
@@ -190,80 +190,80 @@
         "assets": [
           {
             "asset": "XRP",
-            "livePriceThb": 26.68,
-            "bidThb": 26.66,
-            "askThb": 26.67,
-            "pct24": 0.68,
-            "high24": 27.84,
-            "low24": 26.29,
-            "volumeThb24h": 50434257.48,
-            "spreadPct": 0.0374812593703207,
+            "livePriceThb": 27.18,
+            "bidThb": 27.21,
+            "askThb": 27.22,
+            "pct24": 1.72,
+            "high24": 27.44,
+            "low24": 26.33,
+            "volumeThb24h": 24498125.37,
+            "spreadPct": 0.03675119441381114,
             "source": "Bitkub public ticker",
             "holding": 831.0,
-            "holdingValueThb": 22171.079999999998,
+            "holdingValueThb": 22586.579999999998,
             "baselinePriceThb": null,
             "baselineSourceLabel": "V2 live mark",
-            "moveFromBaselinePct": 0.68,
+            "moveFromBaselinePct": 1.72,
             "atrPct": null,
             "dipTriggerPct": null,
             "jumpTriggerPct": null
           },
           {
             "asset": "ADA",
-            "livePriceThb": 4.408,
-            "bidThb": 4.413,
-            "askThb": 4.423,
-            "pct24": 1.4,
-            "high24": 4.523,
-            "low24": 4.347,
-            "volumeThb24h": 3556000.55,
-            "spreadPct": 0.22686025408347973,
+            "livePriceThb": 4.422,
+            "bidThb": 4.424,
+            "askThb": 4.433,
+            "pct24": 0.0,
+            "high24": 4.474,
+            "low24": 4.33,
+            "volumeThb24h": 2635037.86,
+            "spreadPct": 0.2034358047016151,
             "source": "Bitkub public ticker",
             "holding": 28794.0,
-            "holdingValueThb": 126923.952,
+            "holdingValueThb": 127327.06799999998,
             "baselinePriceThb": null,
             "baselineSourceLabel": "V2 live mark",
-            "moveFromBaselinePct": 1.4,
+            "moveFromBaselinePct": 0.0,
             "atrPct": null,
             "dipTriggerPct": null,
             "jumpTriggerPct": null
           },
           {
             "asset": "BTC",
-            "livePriceThb": 1590200.69,
-            "bidThb": 1588843.61,
-            "askThb": 1590200.57,
-            "pct24": 0.24,
-            "high24": 1673780.95,
-            "low24": 1570251.39,
-            "volumeThb24h": 416964240.78,
-            "spreadPct": 0.08533262553168448,
+            "livePriceThb": 1618508.73,
+            "bidThb": 1617685.52,
+            "askThb": 1619467.94,
+            "pct24": 1.82,
+            "high24": 1642252.34,
+            "low24": 1571000.0,
+            "volumeThb24h": 248479360.3,
+            "spreadPct": 0.11018334391717406,
             "source": "Bitkub public ticker",
             "holding": 0.0,
             "holdingValueThb": 0.0,
             "baselinePriceThb": null,
             "baselineSourceLabel": "V2 live mark",
-            "moveFromBaselinePct": 0.24,
+            "moveFromBaselinePct": 1.82,
             "atrPct": null,
             "dipTriggerPct": null,
             "jumpTriggerPct": null
           },
           {
             "asset": "ETH",
-            "livePriceThb": 49663.77,
-            "bidThb": 49596.41,
-            "askThb": 49663.7,
-            "pct24": 1.72,
-            "high24": 51842.27,
-            "low24": 48722.27,
-            "volumeThb24h": 68173751.79,
-            "spreadPct": 0.13549112360981377,
+            "livePriceThb": 49217.67,
+            "bidThb": 49157.07,
+            "askThb": 49197.99,
+            "pct24": -0.77,
+            "high24": 50559.0,
+            "low24": 48347.67,
+            "volumeThb24h": 52890356.73,
+            "spreadPct": 0.08324336662050495,
             "source": "Bitkub public ticker",
             "holding": 0.0,
             "holdingValueThb": 0.0,
             "baselinePriceThb": null,
             "baselineSourceLabel": "V2 live mark",
-            "moveFromBaselinePct": 1.72,
+            "moveFromBaselinePct": -0.77,
             "atrPct": null,
             "dipTriggerPct": null,
             "jumpTriggerPct": null
@@ -313,16 +313,16 @@
           "lastTrade": null,
           "kubFeeCredit": {
             "status": "UNSETTLED; live KUB mark only",
-            "kub_last_thb": 14.55,
-            "kub_bid_thb": 14.55,
-            "kub_ask_thb": 14.56,
-            "ts": "2026-12-07 21:00:21 +07 (+0700)"
+            "kub_last_thb": 14.63,
+            "kub_bid_thb": 14.64,
+            "kub_ask_thb": 14.65,
+            "ts": "2026-12-08 21:00:17 +07 (+0700)"
           },
           "kubStatus": "UNSETTLED; live KUB mark only"
         },
         "automation": {
           "n8nStatus": "UNAVAILABLE",
-          "n8nLastCheckedIso": "2026-12-07 21:00:21 +07 (+0700)",
+          "n8nLastCheckedIso": "2026-12-08 21:00:17 +07 (+0700)",
           "n8nSchedule": "n8n local state file unreadable this run",
           "n8nRecentExecutions": [],
           "n8nPriceAlertState": {
@@ -634,6 +634,16 @@
             "Paper-only V2 dashboard refreshed at 2026-12-07 21:00:21 +07 (+0700).",
             "Portfolio marked at 149,095.03 THB; documented V2 opening-balance benchmark difference 0.00 THB.",
             "V2 state, snapshot, ledger, and n8n state could not be read from Google Drive/macOS resource-deadlock errors; no paper action is represented.",
+            "V1 30k ADA churn remains archived and excluded; no real trade is authorized."
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Crypto paper trading status refreshed",
+          "notes": [
+            "Paper-only V2 dashboard refreshed at 2026-12-08 21:00:17 +07 (+0700) with live Bitkub marks.",
+            "Portfolio marked at 149,913.65 THB; documented V2 opening-balance benchmark difference 0.00 THB.",
+            "V2 state, snapshot, ledger, and n8n state remain unreadable due to Google Drive/macOS resource-deadlock errors; no paper action is represented.",
             "V1 30k ADA churn remains archived and excluded; no real trade is authorized."
           ]
         }
@@ -1581,15 +1591,25 @@
             "V2 state, snapshot, ledger, and n8n state could not be read from Google Drive/macOS resource-deadlock errors; no paper action is represented.",
             "V1 30k ADA churn remains archived and excluded; no real trade is authorized."
           ]
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Crypto paper trading status refreshed",
+          "notes": [
+            "Paper-only V2 dashboard refreshed at 2026-12-08 21:00:17 +07 (+0700) with live Bitkub marks.",
+            "Portfolio marked at 149,913.65 THB; documented V2 opening-balance benchmark difference 0.00 THB.",
+            "V2 state, snapshot, ledger, and n8n state remain unreadable due to Google Drive/macOS resource-deadlock errors; no paper action is represented.",
+            "V1 30k ADA churn remains archived and excluded; no real trade is authorized."
+          ]
         }
       ],
       "cryptoDashboard": {
-        "lastUpdatedIso": "2026-12-07 21:00:21 +07 (+0700)",
+        "lastUpdatedIso": "2026-12-08 21:00:17 +07 (+0700)",
         "mode": "paper-only V2 small-increment planned positions",
         "paperStatus": "PAPER_ONLY",
         "recommendedAction": "SOURCE_UNAVAILABLE — no paper action",
         "dailyStatus": "SOURCE_UNAVAILABLE",
-        "reconciliation": "Current V2 state, snapshot, ledger, and n8n state files could not be read from Google Drive/macOS (Resource deadlock avoided). Holdings are the documented V2 opening balances only; archived V1 churn is excluded.",
+        "reconciliation": "Current V2 state, snapshot, ledger, and n8n state files could not be read from Google Drive/macOS (Resource deadlock avoided). Holdings use documented V2 opening balances only; archived V1 churn is excluded.",
         "reconciliationDetail": {
           "rowCount": 0,
           "latestRowTs": null,
@@ -1615,12 +1635,12 @@
         },
         "v2Rule": "Paper-only; small increments only; one open planned position at a time; max 100 XRP or 500 ADA per new paper position. No real trades authorized.",
         "portfolio": {
-          "valueThb": 149095.032,
+          "valueThb": 149913.648,
           "dailyPnlPct": null,
           "dailyPnlThb": null,
           "vsHoldThb": 0.0,
           "vsHoldPct": 0.0,
-          "benchmarkValueThb": 149095.032,
+          "benchmarkValueThb": 149913.648,
           "feeCreditThb": 0.0,
           "tradeCount": 0,
           "kubHoldingAmount": 0.0,
@@ -1630,13 +1650,13 @@
           {
             "asset": "XRP",
             "amount": 831.0,
-            "valueThb": 22171.079999999998,
+            "valueThb": 22586.579999999998,
             "initialAmount": 831.0
           },
           {
             "asset": "ADA",
             "amount": 28794.0,
-            "valueThb": 126923.952,
+            "valueThb": 127327.06799999998,
             "initialAmount": 28794.0
           },
           {
@@ -1661,80 +1681,80 @@
         "assets": [
           {
             "asset": "XRP",
-            "livePriceThb": 26.68,
-            "bidThb": 26.66,
-            "askThb": 26.67,
-            "pct24": 0.68,
-            "high24": 27.84,
-            "low24": 26.29,
-            "volumeThb24h": 50434257.48,
-            "spreadPct": 0.0374812593703207,
+            "livePriceThb": 27.18,
+            "bidThb": 27.21,
+            "askThb": 27.22,
+            "pct24": 1.72,
+            "high24": 27.44,
+            "low24": 26.33,
+            "volumeThb24h": 24498125.37,
+            "spreadPct": 0.03675119441381114,
             "source": "Bitkub public ticker",
             "holding": 831.0,
-            "holdingValueThb": 22171.079999999998,
+            "holdingValueThb": 22586.579999999998,
             "baselinePriceThb": null,
             "baselineSourceLabel": "V2 live mark",
-            "moveFromBaselinePct": 0.68,
+            "moveFromBaselinePct": 1.72,
             "atrPct": null,
             "dipTriggerPct": null,
             "jumpTriggerPct": null
           },
           {
             "asset": "ADA",
-            "livePriceThb": 4.408,
-            "bidThb": 4.413,
-            "askThb": 4.423,
-            "pct24": 1.4,
-            "high24": 4.523,
-            "low24": 4.347,
-            "volumeThb24h": 3556000.55,
-            "spreadPct": 0.22686025408347973,
+            "livePriceThb": 4.422,
+            "bidThb": 4.424,
+            "askThb": 4.433,
+            "pct24": 0.0,
+            "high24": 4.474,
+            "low24": 4.33,
+            "volumeThb24h": 2635037.86,
+            "spreadPct": 0.2034358047016151,
             "source": "Bitkub public ticker",
             "holding": 28794.0,
-            "holdingValueThb": 126923.952,
+            "holdingValueThb": 127327.06799999998,
             "baselinePriceThb": null,
             "baselineSourceLabel": "V2 live mark",
-            "moveFromBaselinePct": 1.4,
+            "moveFromBaselinePct": 0.0,
             "atrPct": null,
             "dipTriggerPct": null,
             "jumpTriggerPct": null
           },
           {
             "asset": "BTC",
-            "livePriceThb": 1590200.69,
-            "bidThb": 1588843.61,
-            "askThb": 1590200.57,
-            "pct24": 0.24,
-            "high24": 1673780.95,
-            "low24": 1570251.39,
-            "volumeThb24h": 416964240.78,
-            "spreadPct": 0.08533262553168448,
+            "livePriceThb": 1618508.73,
+            "bidThb": 1617685.52,
+            "askThb": 1619467.94,
+            "pct24": 1.82,
+            "high24": 1642252.34,
+            "low24": 1571000.0,
+            "volumeThb24h": 248479360.3,
+            "spreadPct": 0.11018334391717406,
             "source": "Bitkub public ticker",
             "holding": 0.0,
             "holdingValueThb": 0.0,
             "baselinePriceThb": null,
             "baselineSourceLabel": "V2 live mark",
-            "moveFromBaselinePct": 0.24,
+            "moveFromBaselinePct": 1.82,
             "atrPct": null,
             "dipTriggerPct": null,
             "jumpTriggerPct": null
           },
           {
             "asset": "ETH",
-            "livePriceThb": 49663.77,
-            "bidThb": 49596.41,
-            "askThb": 49663.7,
-            "pct24": 1.72,
-            "high24": 51842.27,
-            "low24": 48722.27,
-            "volumeThb24h": 68173751.79,
-            "spreadPct": 0.13549112360981377,
+            "livePriceThb": 49217.67,
+            "bidThb": 49157.07,
+            "askThb": 49197.99,
+            "pct24": -0.77,
+            "high24": 50559.0,
+            "low24": 48347.67,
+            "volumeThb24h": 52890356.73,
+            "spreadPct": 0.08324336662050495,
             "source": "Bitkub public ticker",
             "holding": 0.0,
             "holdingValueThb": 0.0,
             "baselinePriceThb": null,
             "baselineSourceLabel": "V2 live mark",
-            "moveFromBaselinePct": 1.72,
+            "moveFromBaselinePct": -0.77,
             "atrPct": null,
             "dipTriggerPct": null,
             "jumpTriggerPct": null
@@ -1784,16 +1804,16 @@
           "lastTrade": null,
           "kubFeeCredit": {
             "status": "UNSETTLED; live KUB mark only",
-            "kub_last_thb": 14.55,
-            "kub_bid_thb": 14.55,
-            "kub_ask_thb": 14.56,
-            "ts": "2026-12-07 21:00:21 +07 (+0700)"
+            "kub_last_thb": 14.63,
+            "kub_bid_thb": 14.64,
+            "kub_ask_thb": 14.65,
+            "ts": "2026-12-08 21:00:17 +07 (+0700)"
           },
           "kubStatus": "UNSETTLED; live KUB mark only"
         },
         "automation": {
           "n8nStatus": "UNAVAILABLE",
-          "n8nLastCheckedIso": "2026-12-07 21:00:21 +07 (+0700)",
+          "n8nLastCheckedIso": "2026-12-08 21:00:17 +07 (+0700)",
           "n8nSchedule": "n8n local state file unreadable this run",
           "n8nRecentExecutions": [],
           "n8nPriceAlertState": {
@@ -1924,6 +1944,22 @@
     }
   ],
   "dailyLogs": [
+    {
+      "date": "2026-12-08",
+      "title": "Crypto paper trading dashboard updated",
+      "summary": "Paper-only V2 dashboard refreshed with live Bitkub marks; portfolio 149,913.65 THB and current V2 sources remain unreadable.",
+      "projects": [
+        "crypto-paper-trading"
+      ],
+      "subjects": [
+        "crypto-paper-trading"
+      ],
+      "highlights": [
+        "Refreshed BTC, ETH, ADA, XRP, and KUB public Bitkub marks.",
+        "V2 state, snapshot, ledger, and n8n state remain blocked by a Google Drive/macOS resource-deadlock error.",
+        "Holdings use documented V2 opening balances only; V1 churn is preserved and excluded; no real trade is authorized."
+      ]
+    },
     {
       "date": "2026-12-07",
       "title": "Crypto paper trading dashboard updated",
